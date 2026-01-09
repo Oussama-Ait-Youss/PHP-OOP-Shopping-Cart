@@ -1,0 +1,23 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Solution files
+*solution*
+*SOLUTION*
+solutions/
+correction/
+
+# Logs
+*.log
+
+# Composer
+vendor/
+composer.lock
